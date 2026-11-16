@@ -56,11 +56,11 @@
     "url": "https://s3.sa-east-1.amazonaws.com/ckan.saude.gov.br/CNES/cnes_estabelecimentos_csv.zip"
   },
   "cnpj/estabelecimentos_pr_saude.csv": {
-    "alterado_em": "2026-09-21",
+    "alterado_em": "2026-11-16",
     "descricao": "CNPJ Estabelecimentos, PR e saúde, colunas reduzidas sem identificadores (concatenação das 10 partes; só o hash entra no manifesto)",
-    "linhas": 131389,
-    "sha256": "12e1f7643e5c88e694b720f2ac8dab6959af6c9dbb85499cae1ece8247cc5360",
-    "url": "https://dados-abertos-rf-cnpj.casadosdados.com.br/arquivos/2026-09-14/"
+    "linhas": 133612,
+    "sha256": "03483b10fcc2cb06051ed30f5ee3dccc7da0733f7ccc3cb33e29f4d51605c2de",
+    "url": "https://arquivos.receitafederal.gov.br/public.php/webdav/2026-11/"
   },
   "cnpj/municipios_tom_ibge.csv": {
     "alterado_em": "2026-09-14",
