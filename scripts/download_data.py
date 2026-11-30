@@ -44,7 +44,7 @@ MANIFEST_PATH = RAW_DIR / "_manifest.json"
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (compatible; saude-parana/2.1; "
-    "+https://github.com/avnergomes/saude-parana)"
+    "+https://github.com/datageoparana/saude-parana)"
 }
 SIDRA = "https://apisidra.ibge.gov.br/values"
 TIMEOUT_S = 240

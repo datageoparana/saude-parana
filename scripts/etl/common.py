@@ -36,7 +36,7 @@ MANIFEST_PATH = RAW_DIR / "_manifest.json"
 
 USER_AGENT = (
     "Mozilla/5.0 (compatible; saude-parana/2.1; "
-    "+https://github.com/avnergomes/saude-parana)"
+    "+https://github.com/datageoparana/saude-parana)"
 )
 
 log = logging.getLogger("etl")

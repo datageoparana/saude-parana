@@ -2,7 +2,7 @@
 
 Painel público de indicadores de saúde dos 399 municípios do Paraná, construído apenas com dados oficiais e de fonte identificada: IBGE (Registro Civil, Estimativas e Censos), DATASUS (CNES, SIM, SIH, SIOPS), Ministério da Saúde (e-Gestor AB), ANS, InfoDengue (Fiocruz/FGV) e Receita Federal (Dados Abertos do CNPJ).
 
-**🔗 [Acessar](https://avnergomes.github.io/saude-parana/)**
+**🔗 [Acessar](https://datageoparana.github.io/saude-parana/)**
 
 Parte do ecossistema **[Datageo Paraná](https://datageoparana.github.io)**.
 
