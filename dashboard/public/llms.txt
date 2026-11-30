@@ -13,7 +13,7 @@
 - Coverage: all 399 municipalities of Paraná, grouped in 23 IDR regionals and 7 mesoregions
 - Only aggregated data is published; no individual-level records (LGPD)
 - Stack: React, Vite, Recharts, D3.js, Leaflet, Python ETL, GitHub Actions (monthly pipeline)
-- Source inventory and methodology: https://github.com/avnergomes/saude-parana/blob/main/docs/fontes-de-dados.md
+- Source inventory and methodology: https://datageoparana.github.io/referencias.html
 - Free public access. Part of the DataGeo Paraná ecosystem, a public data platform being adopted by IDR-Paraná.
 - Parent hub: https://datageoparana.github.io/ (lists all 10 dashboards)
 - All dashboards: https://datageoparana.github.io/llms.txt
