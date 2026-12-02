@@ -42,17 +42,17 @@
     "url": "https://relatorioaps-prd.saude.gov.br/cobertura/aps?unidadeGeografica=MUNICIPIO&coUf=41&nuCompInicio=202501&nuCompFim=202512"
   },
   "aps/cobertura_2026.json": {
-    "alterado_em": "2026-11-01",
+    "alterado_em": "2026-12-02",
     "descricao": "Cobertura potencial da APS por município do PR, 2026 (e-Gestor AB)",
-    "linhas": 3185,
-    "sha256": "4b46aef1e49d76fee37231406f1e1a30fc874ae261c05ce84289ce5a4a11eecc",
+    "linhas": 3584,
+    "sha256": "c3b2b8c744f968084d0b5ce01f73680b409efee5544d65036790a513aa8238e9",
     "url": "https://relatorioaps-prd.saude.gov.br/cobertura/aps?unidadeGeografica=MUNICIPIO&coUf=41&nuCompInicio=202601&nuCompFim=202612"
   },
   "cnes_estabelecimentos_csv.zip": {
-    "alterado_em": "2026-11-01",
+    "alterado_em": "2026-12-02",
     "descricao": "CNES, cadastro nacional de estabelecimentos (zip; lido em streaming, só PR)",
-    "linhas": 44163,
-    "sha256": "5e945e27139c7317a2c1968e5c64b5b2bfb2df95672cb5d9c12026e15ccc99c3",
+    "linhas": 44339,
+    "sha256": "4f2b42ace72ec85ed019283936ab263b3615effda3fad0c2a6ebd38b9425a504",
     "url": "https://s3.sa-east-1.amazonaws.com/ckan.saude.gov.br/CNES/cnes_estabelecimentos_csv.zip"
   },
   "cnpj/estabelecimentos_pr_saude.csv": {
@@ -70,17 +70,17 @@
     "url": "https://www.gov.br/receitafederal/dados/municipios.csv"
   },
   "infodengue/dengue_pr.json": {
-    "alterado_em": "2026-11-01",
+    "alterado_em": "2026-12-02",
     "descricao": "InfoDengue, dengue: registros semanais por município do PR",
-    "linhas": 58653,
-    "sha256": "e22ff2786fe0dc03eed0afdc8c364e4a765cab0f53854159dc6e16a5d699e88b",
+    "linhas": 60648,
+    "sha256": "e588fa64983aac3dc9b08a938e215d7bc68bb3839e7a9df7089d8cbb32895122",
     "url": "https://info.dengue.mat.br/api/alertcity?geocode=<geocode>&disease=dengue&format=json&ew_start=1&ew_end=53&ey_start=2024&ey_end=2026"
   },
   "leitos_pr.csv": {
-    "alterado_em": "2026-11-01",
+    "alterado_em": "2026-12-02",
     "descricao": "Leitos existentes e SUS por estabelecimento do PR (CGHID/MS), colunas reduzidas",
-    "linhas": 4021,
-    "sha256": "3c19f8623d82703209a0147657b15e51c3f761fae68180c4755116a0da9949a5",
+    "linhas": 4469,
+    "sha256": "c57fa91d4b0ea5021a5ed42f2beb3ac8fa4815685584682cc2b27b0164d87c5d",
     "url": "https://s3.sa-east-1.amazonaws.com/ckan.saude.gov.br/Leitos_SUS/Leitos_csv_2026.zip"
   },
   "nascidos_municipios_pr.json": {
@@ -294,17 +294,17 @@
     "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?sih/cnv/nrpr.def"
   },
   "tabnet/sih_2026.csv": {
-    "alterado_em": "2026-11-01",
+    "alterado_em": "2026-12-02",
     "descricao": "SIH/TabNet: internações por município de residência e capítulo CID-10, 2026",
     "linhas": 400,
-    "sha256": "2234d1a63e6a24127204f07a53813e792156300c30e01537f1efb9e013438e66",
+    "sha256": "f96d69ec4055d8ddb0a0efd587cdb3348a22ab9627989b21a587a0c0bfc86b48",
     "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?sih/cnv/nrpr.def"
   },
   "tabnet/sih_2026_totais.csv": {
-    "alterado_em": "2026-11-01",
+    "alterado_em": "2026-12-02",
     "descricao": "SIH/TabNet: internações, valor total e óbitos por município de residência, 2026",
     "linhas": 400,
-    "sha256": "64107489a7d46975acb81e4414d99e90f3595a54afbf64e728110935339b9674",
+    "sha256": "ead2dfc282de3c6af0b64c118d57d7f9c13244487cf884fc5304b22cdc9cebb1",
     "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?sih/cnv/nrpr.def"
   },
   "tabnet/sim_2010.csv": {
